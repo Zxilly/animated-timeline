@@ -45,8 +45,8 @@ importers:
         specifier: ^8.0.2
         version: 8.0.2(rollup@4.70.0)
       '@rollup/plugin-wasm':
-        specifier: ^6.2.2
-        version: 6.2.2(rollup@4.70.0)
+        specifier: ^6.3.0
+        version: 6.3.0(rollup@4.70.0)
       '@types/earcut':
         specifier: ^3.2.4
         version: 3.2.4
@@ -597,11 +597,11 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/plugin-wasm@6.2.2':
-    resolution: {integrity: sha512-gpC4R1G9Ni92ZIRTexqbhX7U+9estZrbhP+9SRb0DW9xpB9g7j34r+J2hqrcW/lRI7dJaU84MxZM0Rt82tqYPQ==}
+  '@rollup/plugin-wasm@6.3.0':
+    resolution: {integrity: sha512-YclRKV6gJCBahjme1TCJCk3GryCzBRUFdkLREBbO+/sRFTPl64YlvDkN9sZpeAPI8a6oPnNFmHdGfYo/d22yIg==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -638,6 +638,15 @@ packages:
     engines: {node: '>=14.0.0'}
     peerDependencies:
       rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+
+  '@rollup/pluginutils@5.6.0':
+    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -3017,9 +3026,9 @@ snapshots:
     optionalDependencies:
       rollup: 4.70.0
 
-  '@rollup/plugin-wasm@6.2.2(rollup@4.70.0)':
+  '@rollup/plugin-wasm@6.3.0(rollup@4.70.0)':
     dependencies:
-      '@rollup/pluginutils': 5.1.0(rollup@4.70.0)
+      '@rollup/pluginutils': 5.6.0(rollup@4.70.0)
     optionalDependencies:
       rollup: 4.70.0
 
@@ -3048,6 +3057,14 @@ snapshots:
       rollup: 4.70.0
 
   '@rollup/pluginutils@5.5.1(rollup@4.70.0)':
+    dependencies:
+      '@types/estree': 1.0.11
+      estree-walker: 2.0.2
+      picomatch: 4.0.7
+    optionalDependencies:
+      rollup: 4.70.0
+
+  '@rollup/pluginutils@5.6.0(rollup@4.70.0)':
     dependencies:
       '@types/estree': 1.0.11
       estree-walker: 2.0.2
