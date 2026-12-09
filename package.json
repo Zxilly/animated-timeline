@@ -28,7 +28,7 @@
     "@rollup/plugin-json": "^6.2.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.1",
-    "@rollup/plugin-url": "^8.0.2",
+    "@rollup/plugin-url": "^8.1.0",
     "@rollup/plugin-wasm": "^6.3.0",
     "@types/earcut": "^3.2.4",
     "@types/gifsicle": "^5.2.2",
