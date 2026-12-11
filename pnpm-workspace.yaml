@@ -3,3 +3,6 @@ onlyBuiltDependencies:
 
 patchedDependencies:
   minimatch@10.2.6: patches/minimatch@10.2.6.patch
+
+overrides:
+  '@zxilly/bin-wrapper>tar': 8.1.7
