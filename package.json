@@ -46,7 +46,7 @@
     "gifenc": "^1.0.3",
     "globals": "17.15.0",
     "matter-js": "^0.20.0",
-    "opentype.js": "^2.0.0",
+    "opentype.js": "^2.0.1",
     "paper": "^0.17.0",
     "prettier": "^3.10.2",
     "rollup": "^4.70.0",
