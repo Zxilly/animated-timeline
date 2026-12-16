@@ -99,8 +99,8 @@ importers:
         specifier: ^0.20.0
         version: 0.20.0
       opentype.js:
-        specifier: ^2.0.1
-        version: 2.0.1
+        specifier: ^2.0.2
+        version: 2.0.2
       paper:
         specifier: ^0.17.0
         version: 0.17.0
@@ -2113,8 +2113,8 @@ packages:
     resolution: {integrity: sha512-1FlR+gjXK7X+AsAHso35MnyN5KqGwJRi/31ft6x0M194ht7S+rWAvd7PHss9xSKMzE0asv1pyIHaJYq+BbacAQ==}
     engines: {node: '>=12'}
 
-  opentype.js@2.0.1:
-    resolution: {integrity: sha512-P4rQdJ4EY09DSqRk41cFK6Qo25bPVIZXOi23g4E9iJCTFXMsalX+QQfsaSepDAdGDmbO3LzYyF/ksiFDB9E+5Q==}
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==}
     hasBin: true
 
   optionator@0.9.4:
@@ -4594,7 +4594,7 @@ snapshots:
     dependencies:
       mimic-fn: 4.0.0
 
-  opentype.js@2.0.1: {}
+  opentype.js@2.0.2: {}
 
   optionator@0.9.4:
     dependencies:
