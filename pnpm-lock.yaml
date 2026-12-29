@@ -102,8 +102,8 @@ importers:
         specifier: ^2.0.2
         version: 2.0.2
       paper:
-        specifier: ^0.17.0
-        version: 0.17.0
+        specifier: ^0.17.1
+        version: 0.17.1
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -2127,8 +2127,8 @@ packages:
     resolution: {integrity: sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==}
     engines: {node: '>=10'}
 
-  paper@0.17.0:
-    resolution: {integrity: sha512-AWHQVUNScPN/swbCg0wwb2bTerMieraol76Fpn1s+7Zw7R6mMyI0QltMkj/XOS3Jv+9785q0p4eLsYggn63ZQw==}
+  paper@0.17.1:
+    resolution: {integrity: sha512-gi8emrwFOlSKj9KmwbjdtYyxOSOlo07Uersf8fy48eC11ZcOxNM7FiyVCPw7+D0KnfYp+y3vLm3E22PM9gyqPQ==}
     engines: {node: '>=8.0.0'}
 
   parent-module@1.0.1:
@@ -4600,7 +4600,7 @@ snapshots:
     dependencies:
       p-limit: 3.1.0
 
-  paper@0.17.0: {}
+  paper@0.17.1: {}
 
   parent-module@1.0.1:
     dependencies:
